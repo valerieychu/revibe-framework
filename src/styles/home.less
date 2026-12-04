@@ -1,0 +1,126 @@
+///////////// Intro /////////////
+.intro {
+  max-width: 672px;
+  padding: 1.5rem 1rem 0rem;
+  text-align: left;
+  margin: 0 auto;
+  overflow: hidden;
+
+  @media (min-width: 672px) {
+    // positioning
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    overflow: visible; // blobs always visible
+  }
+}
+
+.blob {
+  position: relative;
+}
+
+.pink-blob {
+  position: absolute;
+  left: 22vh;
+  top: -10vh;
+  z-index: 0;
+  pointer-events: none;
+  @media (min-width: 672px) {
+    // positioning
+    left: 60%;
+  }
+}
+
+.blue-blob {
+  position: absolute;
+  left: -17vh;
+  top: 15vh;
+  z-index: 0;
+  pointer-events: none;
+  @media (min-width: 672px) {
+    // positioning
+    left: -21%;
+  }
+}
+
+.green-blob {
+  position: absolute;
+  left: 15vh;
+  top: 30vh;
+  z-index: 0;
+  pointer-events: none;
+  @media (min-width: 672px) {
+    // positioning
+    left: 50%;
+    top: 33%;
+  }
+}
+
+///////////// Select Works /////////////
+
+.todays-digest-pink-blob {
+  max-width: 11rem;
+  height: auto;
+  position: absolute;
+  left: 30vh;
+  top: 0vh;
+  z-index: 0;
+  pointer-events: none;
+  @media (min-width: 672px) {
+    // positioning
+    left: 80%;
+    top: -10%;
+  }
+}
+
+.todays-digest-blue-blob {
+  max-width: 11rem;
+  height: auto;
+  position: absolute;
+  transform: rotate(140deg);
+  left: -13vh;
+  top: 25vh;
+  z-index: 0;
+  pointer-events: none;
+  @media (min-width: 672px) {
+    // positioning
+    left: -21%;
+    top: 40%;
+  }
+}
+
+.todays-digest-green-blob {
+  max-width: 12rem;
+  height: auto;
+  position: absolute;
+  transform: rotate(-20deg);
+  left: 20vh;
+  top: 65vh;
+  z-index: 0;
+  pointer-events: none;
+  @media (min-width: 672px) {
+    // positioning
+    left: 75%;
+    top: 90%;
+  }
+}
+
+// .image {
+//   height: 15rem;
+//   width: 15rem;
+//   margin: 1rem;
+// }
+
+// .imageslideshowwrapper {
+//   display: flex;
+//   flex-direction: row;
+//   gap: 1rem;
+//   overflow-x: auto;
+// }
+
+// .imageslideshow {
+//   max-height: 142px;
+//   width: auto;
+//   margin: 1rem 0;
+// }

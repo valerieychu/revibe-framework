@@ -1,0 +1,37 @@
+///////////// Food Entry Box /////////////
+
+.foodentrybox-container {
+  width: calc(100% - 2rem);
+  padding: 0.7rem 1.5rem;
+  border-radius: 8px;
+  border: 1px solid white;
+  background-color: #683257;
+  cursor: pointer;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
+}
+
+.foodentrybox-container:hover {
+  border-color: #b76e79;
+  background-color: #68325780;
+}
+
+.foodentrybox-container input {
+  font-family: inherit;
+  font-size: 1.15rem;
+  font-style: italic;
+  background: transparent;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: black;
+}
+
+///////////// Desktop (768px and up) /////////////
+
+// @media (min-width: 768px) {
+//   .foodentrybox-container {
+//     width: auto;
+//   }
+// }

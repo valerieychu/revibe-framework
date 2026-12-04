@@ -1,0 +1,45 @@
+{
+  "name": "revibe-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "valerieychu.github.io/revibe-framework",
+  "author": "valerieychu",
+  "keywords": [
+    "gatsby"
+  ],
+  "homepage": "https://valerieychu.github.io/revibe-framework",
+  "scripts": {
+    "develop": "gatsby develop",
+    "start": "gatsby develop",
+    "build": "gatsby build --prefix-paths",
+    "serve": "gatsby serve",
+    "clean": "gatsby clean",
+    "deploy": "gatsby build --prefix-paths && gh-pages -d public"
+  },
+  "dependencies": {
+    "@fontsource/open-sans": "^5.2.6",
+    "@loadable/component": "^5.16.7",
+    "@mdx-js/react": "^2.3.0",
+    "@supabase/supabase-js": "^2.112.4",
+    "gatsby": "^5.14.1",
+    "gatsby-plugin-image": "^3.14.0",
+    "gatsby-plugin-less": "^7.14.0",
+    "gatsby-plugin-manifest": "^5.14.0",
+    "gatsby-plugin-mdx": "^5.14.1",
+    "gatsby-plugin-sharp": "^5.14.0",
+    "gatsby-plugin-sitemap": "^6.14.0",
+    "gatsby-source-filesystem": "^5.14.0",
+    "gatsby-transformer-remark": "^6.14.0",
+    "gatsby-transformer-sharp": "^5.14.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^5.5.0"
+  },
+  "devDependencies": {
+    "css-loader": "^7.1.2",
+    "gh-pages": "^6.3.0",
+    "less": "^4.3.0",
+    "less-loader": "^12.3.0",
+    "style-loader": "^4.0.0"
+  }
+}
