@@ -1,16 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import '../styles/global.less';
 import '../styles/home.less';
-import image from '../images/valeriechu.png';
-import divider from '../images/divider.svg';
-import Header from '../components/header';
-import Footer from '../components/footer';
-import blobblue from '../images/blobblue.png';
-import blobgreen from '../images/blobgreen.png';
-import blobpink from '../images/blobpink.png';
-import arrowdown from '../images/arrowdown.png';
-import FoodEntryBox from '../components/foodentrybox';
-import StarRating from '../components/starrating';
+import flow from '../images/flow.png';
+import CodeBlock from "../components/codechunk";
+import Ex20 from "!!raw-loader!../snippets/20.txt"
 
 const Home = () => {
   return (
@@ -26,7 +19,7 @@ const Home = () => {
             </h1>
             <h2 className='h05'>A revibing framework.</h2>
             <br></br>
-            <h3 className='h4'>by Valerie Chu and Elena Bai</h3>
+            <h3 className='h4'>by Elena Bai and Valerie Chu</h3>
 
             {/* <img src={blobpink} alt='A pink blob.' className='pink-blob' />
             <img src={blobblue} alt='A blue blob.' className='blue-blob' />
@@ -43,7 +36,7 @@ const Home = () => {
             <br></br>
             <br></br>
             <h1 className='h1'>How this works</h1>
-            <p>An HCI project by Valerie Chu and Elena Bai.</p>
+            <p>An HCI project by Elena Bai and Valerie Chu.</p>
             <p>
               (UCLA CS 269-2: Current Topics in AI: Communication with
               Computers)
@@ -68,8 +61,8 @@ const Home = () => {
               HCI artifacts).
             </p>
             <p>
-              **Mad Libs: A Revibing Framework serves as a visual guide to walk
-              researchers through the revibing process.**
+              <b><i>Mad Libs: A Revibing Framework</i> serves as a visual guide to walk
+              researchers through the revibing process.</b>
             </p>
             <p>
               There are two scenarios. In Scenario A, the research paper
@@ -80,8 +73,11 @@ const Home = () => {
             </p>
             <h2>
               Scenario A: the research paper to be revibed published an
-              accompanying GitHub repo Under Scenario A, we make two Conditions.
+              accompanying GitHub repo. 
             </h2>
+            <p>
+              Under Scenario A, we make two Conditions.
+            </p>
             <p>
               Condition A - The model has access to the authors’ source code,
               the paper, and the dataset.
@@ -90,6 +86,10 @@ const Home = () => {
               Condition B - The model has access to only the paper and the
               dataset.
             </p>
+
+            <CodeBlock code="" language="text" />
+            <CodeBlock code={Ex20} language="text" />
+
             {/* <h3 className='h3'>Breakfast</h3>
             <FoodEntryBox
               placeholder='Breakfast today was ...'

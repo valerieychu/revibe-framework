@@ -25,7 +25,7 @@ Condition A - The model has access to the authors’ source code, the paper, and
 
 Condition B - The model has access to only the paper and the dataset.
 
-<!-- ![Descriptive alt text](images/screenshot.png) -->
+![The Workflow](/src/images/flow.png)
 
 ### Step 0: Setup
 

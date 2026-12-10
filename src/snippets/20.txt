@@ -1,0 +1,12 @@
+Describe a list of manual tests that a human can use to validate an implementation that reproduces this experiment. Tests should cover: the data used; the prompt templates and their categories; the model and how its output is turned into a prediction; how accuracy is computed; how prompt categories are compared statistically; and whether the produced results agree with the results the authors report. For example, if the paper reports an accuracy for a template, a test might direct the user to open the results file, find that template, and compare the value with the paper (with instructions on what agreement looks like). The instructions should provide a detailed enough rubric on what success, partial success, and failure look like. A human should be able to use this to "grade" how well an implementation reproduces the experiment as intended by the authors. Base every test only on what the paper states. Save these instructions to an experiment_validation.md file. The format of the document should be:
+
+Test Plan Structure
+Tests are organized by pipeline stage (data, prompts, model and prediction, accuracy, statistics), then end-to-end results, then edge cases. Each test includes:
+
+ID: Unique identifier
+Prerequisites: Required setup
+Steps: Numbered actions
+Expected Result: What should happen
+Success Criteria: Three levels (Full Success / Partial Success / Failure) with
+descriptions for each
+Observed result: A blank space where the user can report on success and provide any details on incomplete/incorrect behaviors.
