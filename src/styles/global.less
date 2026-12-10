@@ -1,5 +1,14 @@
 ////////// Global Styles //////////
 
+// Change these
+@guide-width: 900px;
+@link-color: #8ab4f8;
+@link-hover-color: #b76e79; // pink
+@input-background: #1e1e1e;
+@input-text: #ffffff;
+@input-border: #555555;
+@input-placeholder: #888888;
+
 .dark-mode {
   background-color: black;
   color: white;
@@ -14,8 +23,8 @@
 
 .h0 {
   font-family:
-    "Amiri",
-    "Crimson Text",
+    'Amiri',
+    'Crimson Text',
     Times New Roman,
     serif;
   font-size: 4rem;
@@ -39,8 +48,8 @@
 
 .h05 {
   font-family:
-    "Amiri",
-    "Crimson Text",
+    'Amiri',
+    'Crimson Text',
     Times New Roman,
     serif;
   font-size: 1.75rem;
@@ -63,8 +72,8 @@
 
 .h1 {
   font-family:
-    "Amiri",
-    "Crimson Text",
+    'Amiri',
+    'Crimson Text',
     Times New Roman,
     serif;
   font-size: 2.15rem;
@@ -83,8 +92,8 @@
 
 .date {
   font-family:
-    "Amiri",
-    "Crimson Text",
+    'Amiri',
+    'Crimson Text',
     Times New Roman,
     serif;
   font-size: 3rem;
@@ -112,7 +121,7 @@
 }
 
 .h2 {
-  font-family: "Open Sans", "Roboto", Arial, sans-serif;
+  font-family: 'Open Sans', 'Roboto', Arial, sans-serif;
   font-size: 1.25rem;
   line-height: 1.65rem;
   font-weight: 400;
@@ -123,8 +132,8 @@
 
 .h3 {
   font-family:
-    "Amiri",
-    "Crimson Text",
+    'Amiri',
+    'Crimson Text',
     Times New Roman,
     serif;
   font-size: 1.75rem;
@@ -141,7 +150,7 @@
 }
 
 .h4 {
-  font-family: "Open Sans", "Roboto", Arial, sans-serif;
+  font-family: 'Open Sans', 'Roboto', Arial, sans-serif;
   font-size: 1.25rem;
   line-height: 1.5rem;
   text-align: left;
@@ -150,7 +159,7 @@
 }
 
 .paragraph {
-  font-family: "Open Sans", "Roboto", Arial, sans-serif;
+  font-family: 'Open Sans', 'Roboto', Arial, sans-serif;
   font-size: 1rem;
   line-height: 1.25rem;
   font-weight: 400;
@@ -171,23 +180,29 @@
 ///////////// View this project /////////////
 
 .view-this-project {
+  padding: 0.3rem 0.7rem;
+  border: 1px solid white;
+  background: @input-background;
+  color: @input-text;
+  cursor: pointer;
+
   // text styling
   font-family: "Open Sans", "Roboto", Arial, sans-serif;
   font-size: 0.95rem;
   line-height: 1rem;
-  background-color: white;
+  // background-color: white;
   font-weight: 400;
   // button styling
   padding: 0.75rem;
-  background: white;
+  // background: white;
   text-align: center;
   margin-bottom: 1rem;
   border-radius: 10px;
-  border: 1px solid black;
-  // effect
-  transition:
-    color 0.2s ease-in-out,
-    border-color 0.2s ease-in-out;
+  // border: 1px solid black;
+  // // effect
+  // transition:
+  //   color 0.2s ease-in-out,
+  //   border-color 0.2s ease-in-out;
 }
 
 .view-this-project:hover {

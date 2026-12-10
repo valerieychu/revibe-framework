@@ -11,7 +11,7 @@ const Header = () => {
         </button>
       </div>
       <div className='header-buttons'>
-        <button className='me' onClick={() => navigate('/about')}>
+        <button className='view-this-project' onClick={() => navigate('/about')}>
           About this project
         </button>
       </div>
