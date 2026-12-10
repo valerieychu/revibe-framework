@@ -2,7 +2,7 @@
 
 **UCLA CS 269-2: Current Topics in AI: Communication with Computers**
 
-*An HCI project by [Valerie Chu](https://github.com/valerieychu) and [Elena Bai]().*
+*An HCI project by [Valerie Chu](https://github.com/valerieychu) and [Elena Bai](https://github.com/elenabai12).*
 
 Many research papers do not publish their code. This creates a black box between a paper’s methodology and its findings. We propose a prompting framework that allows a reviewer to revibe a paper’s code: reimplementing model experiments directly from research papers, with the aim of increasing understanding of what happens within the box.
 

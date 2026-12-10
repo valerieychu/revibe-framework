@@ -11,8 +11,20 @@ const About = () => {
         <div className='centered-text'>
           <h1>Mad Libs: A Revibing Framework</h1>
           <p className='paragraph'>
-            An HCI project by Valerie Chu and Elena Bai for UCLA CS 269-2:
-            Current Topics in AI: Communication with Computers.
+            An HCI project by{' '}
+            <a
+              href='https://github.com/valerieychu'
+              style={{ color: '#8ab4f8' }}>
+              Valerie Chu
+            </a>{' '}
+            and{' '}
+            <a
+              href='https://github.com/elenabai12'
+              style={{ color: '#8ab4f8' }}>
+              Elena Bai
+            </a>{' '}
+            for UCLA CS 269-2: Current Topics in AI: Communication with
+            Computers.
           </p>
           <p className='paragraph'>
             Many research papers do not publish their code. This creates a black
