@@ -182,6 +182,18 @@ const Home = () => {
           <a href='#scenario-b'>skip to the accompanying section below</a>.
         </p>
 
+        <button
+          className='view-this-project'
+          style={{ marginRight: '1rem' }}
+          onClick={() =>
+            window.open(
+              'https://github.com/valerieychu/revibe-framework',
+              '_blank',
+            )
+          }>
+          GitHub Repo
+        </button>
+
         {hasRepo ? (
           <>
             <h2>
@@ -319,18 +331,18 @@ const Home = () => {
           table, add <code>--drop-table "Table N"</code>.
         </p>
         <p>
+          Make sure{' '}
           <a
             href='https://github.com/valerieychu/revibe-framework/blob/main/extract_paper.py'
             download>
-            Download extract_paper.py
+            extract_paper.py
           </a>{' '}
-          or{' '}
-          <a href={REPO_LINK} target='_blank' rel='noopener noreferrer'>
-            view the project on GitHub
-          </a>
-          . It deletes the output folder before writing to it. After running it,
-          open the build folders and confirm no target numbers or repo links are
-          left.
+          is downloaded. Each command below saves the extracted paper into a{' '}
+          <code>paper</code> or <code>paper_full</code> folder. If that folder
+          already exists, the script erases it first, so don't keep your own
+          files there. Afterwards, open the <code>paper</code> folder in each
+          run and check that the target numbers are gone. For Condition B, also
+          check that the repo link is gone. Then run the following:
         </p>
         {id && (
           <CodeBlock
