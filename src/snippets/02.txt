@@ -1,0 +1,2 @@
+from datasets import load_dataset
+load_dataset('[HF_DATASET]', '[HF_CONFIG]', split='[SPLIT]').to_json('[DATA_FILE]')

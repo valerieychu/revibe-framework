@@ -1,0 +1,1 @@
+cp study/rubric/experiment_validation.md study/cond_A_run1/experiment_validation_v1_graded.md

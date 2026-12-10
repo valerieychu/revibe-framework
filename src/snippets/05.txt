@@ -1,0 +1,4 @@
+claude --version   # record the Claude Code version
+claude             # start from inside the run's folder
+/status            # record the model
+/permissions       # Condition B: confirm the deny rules loaded

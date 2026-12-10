@@ -1,0 +1,1 @@
+Without changing any code: for each decision in ASSUMPTIONS.md, say which part of the paper (section, appendix, figure, or table) it was based on, or say that it was a guess. Then list the questions you would ask the authors.

@@ -1,0 +1,5 @@
+# Mac, Linux or WSL
+curl -fsSL https://claude.ai/install.sh | bash
+
+# Windows (run in PowerShell instead)
+irm https://claude.ai/install.ps1 | iex

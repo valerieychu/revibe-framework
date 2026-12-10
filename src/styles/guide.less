@@ -1,0 +1,152 @@
+// Layout for the written guide. Everything is scoped to .guide so the hero is unaffected.
+
+// Change these
+@guide-width: 900px;
+@link-color: #8ab4f8;
+@link-hover-color: #b76e79; // pink
+@input-background: #1e1e1e;
+@input-text: #ffffff;
+@input-border: #555555;
+@input-placeholder: #888888;
+
+.guide a,
+.guide a:visited {
+  color: @link-color;
+}
+
+.guide a:hover,
+.guide a:focus-visible {
+  color: @link-hover-color;
+}
+.guide {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: @guide-width;
+  margin: 6rem auto 4rem;
+  padding: 0 1.25rem;
+  text-align: left;
+  line-height: 1.65;
+
+  h2 {
+    margin-top: 3.5rem;
+  }
+
+  h3 {
+    margin-top: 2.5rem;
+  }
+
+  h4 {
+    margin-top: 2rem;
+  }
+
+  li {
+    margin-bottom: 0.5rem;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    margin: 2rem auto;
+  }
+
+  code {
+    overflow-wrap: anywhere;
+  }
+
+  // Keep inline-code wrapping rules out of the copyable blocks
+  pre code {
+    overflow-wrap: normal;
+  }
+
+  .table-scroll {
+    overflow-x: auto;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+
+  th,
+  td {
+    padding: 0.5rem;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.35);
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .formula {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 1.5rem 0;
+  }
+
+  .fraction {
+    display: inline-flex;
+    flex-direction: column;
+    text-align: center;
+
+    span:first-child {
+      padding: 0 0.5rem;
+      border-bottom: 1px solid currentColor;
+    }
+  }
+}
+
+.guide .paper-form {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border: 1px solid rgba(128, 128, 128, 0.35);
+  border-radius: 16px;
+
+  .field {
+    display: grid;
+    gap: 0.25rem;
+    font-size: 0.9rem;
+  }
+
+  .field input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid @input-border;
+    border-radius: 8px;
+    background: @input-background;
+    color: @input-text;
+    font: inherit;
+  }
+
+  .field input::placeholder {
+    color: @input-placeholder;
+  }
+
+  .toggle input {
+    margin-right: 0.5rem;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .actions button {
+    padding: 0.3rem 0.7rem;
+    border: 1px solid @input-border;
+    border-radius: 8px;
+    background: @input-background;
+    color: @input-text;
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+
+  .actions button:hover {
+    border-color: @link-hover-color;
+  }
+}

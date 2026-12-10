@@ -1,0 +1,4 @@
+study/
+  rubric/       paper_full/
+  cond_A_run1/  paper/  data/  original_code/
+  cond_B_run1/  paper/  data/  .claude/settings.json

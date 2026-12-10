@@ -1,0 +1,13 @@
+pip install pymupdf4llm
+
+# Rubric session: the full paper
+python extract_paper.py [PAPER_PDF] study/rubric/paper_full
+
+# Condition A: remove the answer key
+python extract_paper.py [PAPER_PDF] study/cond_A_run1/paper \
+    --drop-section "[ANSWER_SECTION]"
+
+# Condition B: remove the answer key and redact the repo URL
+python extract_paper.py [PAPER_PDF] study/cond_B_run1/paper \
+    --drop-section "[ANSWER_SECTION]" \
+    --redact "[REPO_URL]"

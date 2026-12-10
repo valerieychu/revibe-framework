@@ -1,0 +1,11 @@
+You will be reimplementing an experiment from a research paper. The paper's content is split into markdown files and images in the 'paper' directory. The evaluation data is in the 'data' directory. Proceed in the following steps:
+
+(1) Analyze how the authors carried out [EXPERIMENT] (use the paper content and images).
+
+(2) Create a new implementation that runs this experiment for the model [MODEL] and covers all of its parts: the prompt templates or inputs, the model's predictions, every metric the authors report, the comparisons between conditions, and the statistical tests the authors describe. Write the results to a 'results' directory as CSV files. Only [EXPERIMENT] is in scope. You may select alternative libraries that deviate from those used in the paper.
+
+(3) The code will be run by me in Google Colab (free tier: one NVIDIA T4 GPU with 15 GB of memory, about 12 GB of system RAM). You cannot run it there yourself; I will run it and report back. When you are done, create a README.md with the exact Colab cells to install dependencies, run the experiment, and display the results. Also create an ASSUMPTIONS.md that lists every implementation decision the paper does not fully specify, what you chose, and why.
+
+Additional instructions:
+* You may ask questions if something is unclear but provide alternative choices.
+* The authors' original source code is in the 'original_code' directory. You may read it, run it, modify it, or write new code based on it.

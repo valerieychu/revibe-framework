@@ -1,0 +1,9 @@
+# Mac or Linux
+python3 -m venv .venv
+source .venv/bin/activate
+
+# Windows (Git Bash): use these two lines instead
+# python -m venv .venv
+# source .venv/Scripts/activate
+
+pip install pymupdf4llm

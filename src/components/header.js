@@ -7,7 +7,7 @@ const Header = () => {
     <header className='header'>
       <div className='header-name-position'>
         <button className='header-name' onClick={() => navigate('/')}>
-          by Valerie Chu and Elena Bai
+          UCLA CS 269: Current Topics in AI: Communication with Computers
         </button>
       </div>
       <div className='header-buttons'>
