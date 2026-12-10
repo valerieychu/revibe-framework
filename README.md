@@ -14,6 +14,8 @@ Our framework adapts [“Revibing Code from Papers: Reimplementing HCI Artifacts
 
 There are two scenarios. In Scenario A, the research paper published an accompanying GitHub repo. In Scenario B, the research paper did not. This guide starts by outlining how to create a revibe within Scenario A. For guidance on Scenario B, skip to the accompanying section below.
 
+✨ → Click [here](https://valerieychu.github.io/revibe-framework) to check out the final website! ← ✨
+
 ## Before you start: set up your computer
 
 Do these by hand, once per study.
@@ -316,3 +318,5 @@ Then report finding-level outcomes:
 ## Scenario B: the research paper to be revibed did not publish an accompanying GitHub repo
 
 A paper without a published repo effectively functions as Condition B, so follow all of the Condition B steps. There is no repo URL to redact (leave out `--redact`), and you skip 0.3.
+
+## ✨ → Click [here](https://valerieychu.github.io/revibe-framework) to check out the final website! ← ✨
