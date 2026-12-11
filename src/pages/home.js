@@ -194,6 +194,18 @@ const Home = () => {
           GitHub Repo
         </button>
 
+        <button
+          className='view-this-project'
+          style={{ marginRight: '1rem' }}
+          onClick={() =>
+            window.open(
+              'https://github.com/valerieychu/revibe-framework/blob/main/CS_269_Final_Report.pdf',
+              '_blank',
+            )
+          }>
+          Final Report
+        </button>
+
         {hasRepo ? (
           <>
             <h2>

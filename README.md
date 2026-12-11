@@ -16,6 +16,9 @@ There are two scenarios. In Scenario A, the research paper published an accompan
 
 ✨ → Click [here](https://valerieychu.github.io/revibe-framework) to check out the final website! ← ✨
 
+⭐️ → Click [here](https://github.com/valerieychu/revibe-framework/blob/main/CS_269_Final_Report.pdf) to check out the final report! ← ⭐️
+
+
 ## Before you start: set up your computer
 
 Do these by hand, once per study.
@@ -320,3 +323,4 @@ Then report finding-level outcomes:
 A paper without a published repo effectively functions as Condition B, so follow all of the Condition B steps. There is no repo URL to redact (leave out `--redact`), and you skip 0.3.
 
 ## ✨ → Click [here](https://valerieychu.github.io/revibe-framework) to check out the final website! ← ✨
+## ⭐️ → Click [here](https://github.com/valerieychu/revibe-framework/blob/main/CS_269_Final_Report.pdf) to check out the final report! ← ⭐️
