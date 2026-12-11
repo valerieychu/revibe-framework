@@ -351,15 +351,21 @@ const Home = () => {
           />
         )}
         <CodeBlock code={extractCommands(values, hasRepo)} language='bash' />
+        <p>
+          Manually double check to make sure everything you filled out in
+          headings and tables to hide are indeed not extracted.
+        </p>
 
         <h4>0.2. Get the dataset</h4>
         {hasData ? (
           <>
             <p>
               Use the same data for every run. Run this in Colab, then download
-              the file. If the dataset isn't on Hugging Face, skip the command
-              below, download the data from the source the paper cites, and put
-              it in <code>data/</code> with the README as specified below.
+              the file. (You probably need to tweak the code below depending on
+              your dataset.) If the dataset isn't on Hugging Face, skip the
+              command below, download the data from the source the paper cites,
+              and put it in <code>data/</code> with the README as specified
+              below.
             </p>
             <CodeBlock code={f(dataset)} language='python' />
             <p>
@@ -371,6 +377,12 @@ const Home = () => {
         ) : (
           <p>Skip: this experiment needs no separate dataset.</p>
         )}
+        <p>
+          (Basically, study/cond_a_run1/data/README.md should be the same as
+          study/cond_b_run1/data/README.md, and
+          study/cond_a_run1/data/datafilename.jsonl should be the same as
+          study/cond_b_run1/data/datafilename.jsonl)
+        </p>
 
         <h4>0.3. Get the original code (Condition A only)</h4>
         {hasRepo ? (
@@ -384,10 +396,16 @@ const Home = () => {
           Save this as <code>cond_B_run1/.claude/settings.json</code>:
         </p>
         <CodeBlock code={block} language='json' />
+        <p>To check it worked:</p>
+        <CodeBlock
+          code='cat study/cond_B_run1/.claude/settings.json'
+          language='json'
+        />
 
         <h4>0.5. Set up sessions</h4>
         <p>
-          Start a fresh session for each run. Check that{' '}
+          Start a fresh session for each run. (If you encounter any problems,
+          make sure you're logged in.) Check that{' '}
           <code>~/.claude/CLAUDE.md</code> and the run folder contain nothing
           about this project, and use the same model in every build session.
         </p>
@@ -444,26 +462,57 @@ const Home = () => {
           freeze the result. Both conditions use the same rubric.
         </p>
         <CodeBlock code={f(rubric)} language='text' />
+        <p>Now exit the session and begin a new one.</p>
 
         <h4>2.1. Unaided build (adapted)</h4>
+        <p>From now on, there's a split: Condition A and Condition B.</p>
+        <p>
+          Condition A: start a new Claude session inside study/cond_A_run1/ and
+          do 2.1 through 2.7.
+        </p>
+        <p>
+          Condition B: start a new Claude session inside study/cond_A_run1/ and
+          do 2.1 through 2.7.
+        </p>
+        <p>
+          Within a condition, stay in the same session from 2.1 to 2.7. If you
+          close it, run <code>claude --continue</code> from that run folder to
+          pick up where you left off. The sessions are separate though, so it
+          doesn't matter whether you do Condition A or Condition B first.
+        </p>
+
         {hasRepo && (
           <>
             <p>
-              The two prompts are identical except for the last bullet point.
+              The two prompts below are identical except for the last bullet
+              point.
             </p>
             <p>
               <b>Condition A</b>
             </p>
+            <p>
+              You must make sure you've exited the previous session. Now cd into
+              Condition A and start a new session.
+            </p>
+            <CodeBlock code='cd study/cond_A_run1 && claude' language='bash' />
             <CodeBlock code={f(forData(buildA))} language='text' />
           </>
         )}
         <p>
           <b>Condition B</b>
         </p>
+        <p>
+          Remember, Condition A and Condition B are ran in separate sessions. So
+          don't do Condition B until you've finished 2.1 to 2.7 for Condition A.
+        </p>
+        <p>
+          Before beginning Condition B, you must make sure you've exited the
+          previous session. Now cd into Condition B and start a new session.
+        </p>
         <CodeBlock code={f(forData(buildB))} language='text' />
         <p>
-          Then upload the run folder to Colab, set the runtime to T4 GPU, and
-          run the README cells exactly as written.
+          Then upload the run folder (cond_A_run1) to Colab, set the runtime to
+          T4 GPU, and run the README cells exactly as written.
         </p>
 
         <h4>2.2. Debug until it runs (verbatim)</h4>
